@@ -41,7 +41,7 @@ FTB-Cobblemon-Quests/
 ├── INSTALL.md                          # Quick installation guide
 ├── QUEST_STRUCTURE.md                  # Detailed quest structure
 ├── QUEST_TREE.md                       # Visual quest tree
-├── LICENSE                             # MIT License
+├── LICENSE                             # Noa3 No-AI License
 └── config/
     └── ftbquests/
         ├── quests.snbt                 # Main configuration
