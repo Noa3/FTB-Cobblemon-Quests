@@ -322,7 +322,7 @@ Want to improve this questpack?
 
 ## 📄 License
 
-This questpack is released under the MIT License. Feel free to use, modify, and distribute for any purpose.
+[Noa3 No-AI License 1.0](LICENSE): people may use, change and share this project. AI systems (LLMs) may not use it, learn from it, store it or change it, unless they work on Noa3's instruction.
 
 ## 🔗 Useful Links
 

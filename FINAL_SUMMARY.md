@@ -146,7 +146,7 @@ FTB-Cobblemon-Quests/
 ├── QUEST_STRUCTURE.md                 (Quest organization)
 ├── QUEST_TREE.md                      (Visual quest trees)
 ├── SUMMARY.md                         (Updated - project summary)
-├── LICENSE                            (MIT License)
+├── LICENSE                            (Noa3 No-AI License)
 └── config/
     └── ftbquests/
         ├── quests.snbt                (Main config - 50 lines)
@@ -295,7 +295,7 @@ FTB-Cobblemon-Quests/
    - Complete statistics
    - Technical specifications
 
-7. **LICENSE** (MIT)
+7. **LICENSE** (Noa3 No-AI License)
    - Open source license
 
 **Total Documentation:** ~36KB of comprehensive guides
